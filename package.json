@@ -1,0 +1,21 @@
+{
+  "name": "stayhub",
+  "version": "1.0.0",
+  "description": "**Find the right place to stay. Make smarter accommodation decisions.**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shubham-Pancha1/StayHub.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Shubham-Pancha1/StayHub/issues"
+  },
+  "homepage": "https://github.com/Shubham-Pancha1/StayHub#readme"
+}
