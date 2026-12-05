@@ -4,7 +4,10 @@ backend/.env
 *.env
 !.env.example
 !backend/.env.example
-
+node_modules/
+venv/
+.venv/
+__pycache__/
 # Python
 __pycache__/
 *.py[cod]
