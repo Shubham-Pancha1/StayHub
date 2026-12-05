@@ -1,0 +1,1 @@
+"""StayHub backend application package."""
